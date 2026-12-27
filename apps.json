@@ -9,6 +9,14 @@
   },
   "apps": [
     {
+      "repo": "llamajose/signer",
+      "name": "Signer",
+      "description": "Sign and install IPAs on your iPhone or iPad with your own Apple ID or a .p12.",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "prerelease": true
+    },
+    {
       "repo": "SideStore/SideStore",
       "name": "SideStore",
       "description": "Sideload apps on-device without a computer.",
